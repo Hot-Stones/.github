@@ -2,8 +2,8 @@
 
 > [INFO]
 > **Estado:** 🏗️ En Desarrollo (Fase de Prototipado)
-> **Motor:** Godot Engine
-> **Última Modificación:** [[2026-03-11]]
+> **Motor:** Defold (LuaJIT)
+> **Última Modificación:** [[2026-12-02]]
 
 ---
 
@@ -11,25 +11,27 @@
 Este es el grupo de trabajo para este desarrollo 2D/3D:
 
 ### 💡 Dirección Creativa e Ideas
-* **[Oscar]** - Diseño de mecánicas y mundo.
-* **[Fran]** - Narrativa y diseño de niveles.
+- **[Oscar]** - Diseño de mecánicas y mundo.
+- **[Fran]** - Narrativa y diseño de niveles.
 
 ### 🎨 Arte y Estética
-* **[Fran?]** - Creación de sprites, modelos y texturas.
+- **[Fran?]** - Creación de sprites, modelos y texturas.
 
 ### 🎶 Audio y Sonido
-* **[Chupapitos]** - Composición musical y efectos de sonido (SFX).
+- **[Chupapitos]** - Composición musical y efectos de sonido (SFX).
 
 ### 💻 Programación
-* **[Comunista24]** - Arquitectura del juego y GDScript.
-* **[Pixaisa]** - Sistemas y lógica telemática.
+- **[Comunista24]**
+- **[Pixaisa]**
+- **[Dalton]**
+- **[Maxim]**
 
 ---
 
 ## 🛠️ Herramientas de Trabajo
-- [ ] **Motor:** [[Godot]]
+- [ ] **Motor:** [[Defold]]
 - [ ] **Control de Versiones:** GitHub Desktop
 - [ ] **Comunicación:** Discord / Github Projects
 - [ ] **Planificación:** Obsidian (GDD interno)
 ---
-#proyectos #videojuegos #godot #equipo
+#proyectos #videojuegos #defold #equipo
