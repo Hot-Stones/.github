@@ -15,7 +15,7 @@ Este es el grupo de trabajo para este desarrollo 2D/3D:
 - **[Fran]** - Narrativa y diseño de niveles.
 
 ### 🎨 Arte y Estética
-- **[Fran?]** - Creación de sprites, modelos y texturas.
+- **[Carmen]** - Creación de sprites, modelos y texturas.
 
 ### 🎶 Audio y Sonido
 - **[Chupapitos]** - Composición musical y efectos de sonido (SFX).
